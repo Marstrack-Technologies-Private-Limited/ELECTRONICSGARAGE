@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tennis Shop</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Bebas+Neue&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Bebas+Neue&display=swap");
+
+      :root {
+        --green-dark: #2f5a50;
+        --green-medium: #4b8e81;
+        --green-light: #8fe2d0;
+        --white: #ffffff;
+        --black: #000000;
+      }
+
+      body {
+        margin: 0;
+        font-family: "Open Sans", sans-serif;
+        background-color: #2f5a50; /* Base background for the whole page */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        padding: 20px;
+        box-sizing: border-box;
+      }
+
+      .container {
+        display: flex;
+        width: 100%;
+        max-width: 1200px; /* Adjust as needed */
+        height: 800px; /* Adjust as needed to match the image aspect ratio */
+        background-color: var(--green-dark); /* Main container background */
+        border-radius: 30px;
+        overflow: hidden;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+      }
+
+      .sidebar {
+        width: 100px;
+        background-color: var(--green-medium);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 30px 0;
+        border-top-left-radius: 30px;
+        border-bottom-left-radius: 30px;
+      }
+
+      .sidebar-top {
+        margin-bottom: 50px;
+        font-size: 2em;
+        color: var(--white);
+      }
+
+      .sidebar-menu {
+        list-style: none;
+        padding: 0;
+        margin: auto 0; /* Pushes menu to center vertically */
+      }
+
+      .sidebar-menu li {
+        margin-bottom: 40px;
+      }
+
+      .sidebar-menu a {
+        color: var(--white);
+        font-size: 1.5em;
+        text-decoration: none;
+        transition: color 0.3s ease;
+      }
+
+      .sidebar-menu a:hover {
+        color: var(--green-light);
+      }
+
+      .sidebar-profile img {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 2px solid var(--white);
+      }
+
+      .main-content {
+        flex-grow: 1;
+        background-color: var(--green-dark);
+        display: flex;
+        flex-direction: column;
+        padding: 30px;
+        border-top-right-radius: 30px;
+        border-bottom-right-radius: 30px;
+        position: relative;
+        overflow: hidden; /* For the main hero image */
+      }
+
+      .header {
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        gap: 20px;
+        margin-bottom: 20px;
+      }
+
+      .search-bar {
+        background-color: var(--green-medium);
+        border-radius: 20px;
+        padding: 8px 15px;
+        display: flex;
+        align-items: center;
+        color: var(--white);
+        font-size: 0.9em;
+        gap: 10px;
+        width: 150px; /* Adjust width */
+      }
+
+      .search-bar i {
+        font-size: 1.1em;
+      }
+
+      ?.filter-icon,
+      .instagram-icon {
+        background-color: var(--green-medium);
+        border-radius: 50%;
+        width: 40px;
+        height: 40px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: var(--white);
+        font-size: 1.1em;
+      }
+
+      .hero-section {
+        flex-grow: 1;
+        display: flex;
+        position: relative; /* For positioning the image and text */
+        margin-bottom: 30px;
+      }
+
+      .hero-image {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-image: url("https://i.imgur.com/your-prince-of-tennis-image.jpg"); /* Replace with your actual image URL */
+        background-size: contain; /* or 'cover' depending on desired cropping */
+        background-position: left center;
+        background-repeat: no-repeat;
+        z-index: 1;
+      }
+
+      .hero-text {
+        position: absolute;
+        right: 0;
+        top: 50%;
+        transform: translateY(-50%);
+        text-align: right;
+        color: var(--white);
+        font-family: "Bebas Neue", sans-serif;
+        font-size: 6em; /* Adjust size */
+        line-height: 0.9;
+        z-index: 2;
+        padding-right: 50px; /* Space from the right edge */
+      }
+
+      .hero-text h1:first-child {
+        color: var(--white); /* For "HIT HARD" */
+      }
+
+      .hero-text h1:last-child {
+        color: var(--white); /* For "WIN BIG" */
+      }
+
+      .bottom-section {
+        display: flex;
+        gap: 30px;
+        z-index: 3; /* Ensure it's above hero image */
+      }
+
+      .new-arrivals {
+        background-color: var(--green-medium);
+        border-radius: 20px;
+        padding: 20px;
+        width: 200px; /* Fixed width as per design */
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-around;
+        text-align: center;
+        color: var(--white);
+        height: 200px; /* Fixed height for alignment */
+        position: relative; /* For the curved top-left */
+        overflow: hidden; /* To hide overflow from the pseudo-element */
+      }
+
+      .new-arrivals::before {
+        content: "";
+        position: absolute;
+        top: -50px; /* Adjust to control the curve */
+        left: -50px; /* Adjust to control the curve */
+        width: 100px; /* Size of the circle */
+        height: 100px; /* Size of the circle */
+        background-color: var(--green-dark); /* Color of the curve */
+        border-radius: 50%;
+      }
+
+      .new-arrivals h2 {
+        font-size: 1.2em;
+        margin-bottom: 10px;
+        font-weight: 600;
+      }
+
+      .new-arrivals img {
+        width: 80px;
+        height: 80px;
+        object-fit: cover;
+        border-radius: 10px;
+        margin-bottom: 15px;
+      }
+
+      .btn-get-now {
+        background-color: var(--white);
+        color: var(--green-dark);
+        border: none;
+        padding: 10px 20px;
+        border-radius: 20px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+      }
+
+      .btn-get-now:hover {
+        background-color: var(--green-light);
+      }
+
+      .discount-banner {
+        flex-grow: 1;
+        background-color: var(--green-medium);
+        border-radius: 20px;
+        display: flex;
+        position: relative;
+        overflow: hidden; /* For the image inside */
+        height: 200px; /* Fixed height for alignment */
+      }
+
+      .discount-content {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+        padding: 30px;
+        color: var(--white);
+        z-index: 2; /* Ensure text is above image */
+      }
+
+      .discount-content p {
+        font-family: "Bebas Neue", sans-serif;
+        font-size: 2.8em; /* Adjust size */
+        margin: 0;
+        line-height: 1;
+      }
+
+      .discount-content p:last-of-type {
+        margin-bottom: 15px;
+      }
+
+      .btn-shop-now {
+        background-color: var(--green-light);
+        color: var(--green-dark);
+        border: none;
+        padding: 10px 25px;
+        border-radius: 20px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+      }
+
+      .btn-shop-now:hover {
+        background-color: var(--white);
+      }
+
+      .discount-image {
+        width: 40%; /* Adjust as needed */
+        background-image: url("https://i.imgur.com/your-tennis-player-image.jpg"); /* Replace with your actual image URL */
+        background-size: cover;
+        background-position: center;
+        border-top-right-radius: 20px;
+        border-bottom-right-radius: 20px;
+        position: absolute;
+        top: 0;
+        right: 0;
+        height: 100%;
+        z-index: 1;
+      }
+
+      /* Adjustments for responsiveness (optional, but good practice) */
+      @media (max-width: 1024px) {
+        .container {
+          flex-direction: column;
+          height: auto;
+          max-width: 90%;
+        }
+
+        .sidebar {
+          width: 100%;
+          height: auto;
+          flex-direction: row;
+          justify-content: space-around;
+          padding: 15px 0;
+          border-radius: 20px 20px 0 0;
+        }
+
+        .sidebar-top {
+          margin-bottom: 0;
+        }
+
+        .sidebar-menu {
+          flex-direction: row;
+          margin: 0;
+          gap: 20px;
+        }
+
+        .sidebar-menu li {
+          margin-bottom: 0;
+        }
+
+        .sidebar-profile {
+          display: none; /* Hide profile for smaller screens */
+        }
+
+        .main-content {
+          padding: 20px;
+          border-radius: 0 0 20px 20px;
+        }
+
+        .header {
+          justify-content: space-between;
+        }
+
+        .hero-text {
+          font-size: 4em;
+          padding-right: 20px;
+        }
+
+        .bottom-section {
+          flex-direction: column;
+          gap: 20px;
+        }
+
+        .new-arrivals,
+        .discount-banner {
+          width: auto;
+          height: auto;
+        }
+
+        .discount-banner {
+          flex-direction: column;
+        }
+
+        .discount-image {
+          width: 100%;
+          height: 150px;
+          position: relative;
+          border-radius: 0 0 20px 20px;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .hero-text {
+          font-size: 3em;
+        }
+
+        .search-bar {
+          width: 120px;
+        }
+
+        .discount-content p {
+          font-size: 2em;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <aside class="sidebar">
+        <div class="sidebar-top">
+          <i class="fas fa-crosshairs"></i>
+        </div>
+        <ul class="sidebar-menu">
+          <li>
+            <a href="#"><i class="fas fa-home"></i></a>
+          </li>
+          <li>
+            <a href="#"><i class="fas fa-tshirt"></i></a>
+          </li>
+          <li>
+            <a href="#"><i class="fas fa-star"></i></a>
+          </li>
+          <li>
+            <a href="#"><i class="fas fa-shopping-cart"></i></a>
+          </li>
+        </ul>
+        <div class="sidebar-profile">
+          <img src="https://via.placeholder.com/40" alt="Profile" />
+        </div>
+      </aside>
+      <main class="main-content">
+        <header class="header">
+          <div class="search-bar">
+            <i class="fas fa-search"></i>
+            <span>SEARCH</span>
+          </div>
+          <div class="filter-icon">
+            <i class="fas fa-sliders-h"></i>
+          </div>
+          <div class="instagram-icon">
+            <i class="fab fa-instagram"></i>
+          </div>
+        </header>
+
+        <div class="hero-section">
+          <div class="hero-image"></div>
+          <div class="hero-text">
+            <h1>HIT HARD</h1>
+            <h1>WIN BIG</h1>
+          </div>
+        </div>
+
+        <div class="bottom-section">
+          <div class="new-arrivals">
+            <h2>NEW ARRIVALS</h2>
+            <img
+              src="https://via.placeholder.com/80x80"
+              alt="New Arrival Product"
+            />
+            <button class="btn-get-now">GET NOW</button>
+          </div>
+          <div class="discount-banner">
+            <div class="discount-content">
+              <p>40% OFF</p>
+              <p>ON RACKET</p>
+              <button class="btn-shop-now">SHOP NOW</button>
+            </div>
+            <div class="discount-image"></div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

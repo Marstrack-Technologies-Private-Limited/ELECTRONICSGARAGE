@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tennis Shop</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #2a3c34;
+        color: #fff;
+      }
+      .container {
+        display: flex;
+        height: 100vh;
+      }
+      .sidebar {
+        width: 80px;
+        background-color: #1a2521;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding-top: 20px;
+      }
+      .sidebar img {
+        width: 40px;
+        height: 40px;
+        margin: 20px 0;
+        border-radius: 50%;
+      }
+      .sidebar .icon {
+        font-size: 24px;
+        margin: 20px 0;
+        color: #fff;
+      }
+      .main-content {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        padding: 20px;
+      }
+      .header {
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+      }
+      .header button {
+        background-color: #3a4c44;
+        border: none;
+        color: #fff;
+        padding: 10px 20px;
+        margin: 0 10px;
+        border-radius: 20px;
+        cursor: pointer;
+      }
+      .banner {
+        flex: 1;
+        background-color: #3a4c44;
+        border-radius: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 40px;
+        margin-top: 20px;
+      }
+      .banner-text {
+        font-size: 72px;
+        font-weight: bold;
+        line-height: 1;
+      }
+      .promo-section {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 20px;
+      }
+      .promo-box {
+        background-color: #1a2521;
+        border-radius: 20px;
+        padding: 20px;
+        text-align: center;
+        width: 48%;
+      }
+      .promo-box img {
+        width: 100px;
+        height: 100px;
+        margin-bottom: 10px;
+      }
+      .promo-box h3 {
+        font-size: 24px;
+        margin: 10px 0;
+      }
+      .promo-box button {
+        background-color: #3a4c44;
+        border: none;
+        color: #fff;
+        padding: 10px 20px;
+        border-radius: 20px;
+        cursor: pointer;
+      }
+      .promo-box.discount {
+        background-color: #3a4c44;
+      }
+      .promo-box.discount h3 {
+        font-size: 36px;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="sidebar">
+        <div class="icon">✨</div>
+        <div class="icon">🏠</div>
+        <div class="icon">😊</div>
+        <div class="icon">🛍️</div>
+        <div class="icon">❤️</div>
+        <img src="https://via.placeholder.com/40" alt="Profile" />
+      </div>
+      <div class="main-content">
+        <div class="header">
+          <button>SEARCH</button>
+          <button>☰</button>
+          <button>📷</button>
+        </div>
+        <div class="banner">
+          <div class="banner-text">HIT HARD<br />WIN BIG</div>
+        </div>
+        <div class="promo-section">
+          <div class="promo-box">
+            <img src="https://via.placeholder.com/100" alt="New Arrival" />
+            <h3>NEW ARRIVALS</h3>
+            <button>GET NOW</button>
+          </div>
+          <div class="promo-box discount">
+            <h3>40% OFF<br />ON RACKET</h3>
+            <button>SHOP NOW</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
