@@ -1,0 +1,214 @@
+* {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+:root {
+  --text-color: #fff;
+  --bg-color: #002d62;
+  --font--weight: 500;
+}
+input {
+  background-color: white;
+  padding: 2px 5px;
+}
+button {
+  cursor: pointer;
+}
+input,
+select {
+  padding: 2px 5px;
+  border: 1px solid black;
+  border-radius: 3px;
+}
+textarea {
+  border: 1px solid black;
+  padding: 4px;
+}
+
+.table__pos__app {
+  overflow: auto;
+  margin: 10px;
+  padding: 10px 5px;
+  width: 98%;
+  border-radius: 5px;
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 2px 5px -1px,
+    rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
+  text-transform: uppercase;
+  background: rgb(243, 245, 247);
+  font-size: 12px;
+}
+.table__pos__app_for_print {
+  overflow: auto;
+  margin: 10px;
+  padding: 10px 5px;
+  width: 98%;
+  border-radius: 5px;
+  /* box-shadow: rgba(50, 50, 93, 0.25) 0px 2px 5px -1px,
+    rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
+  text-transform: uppercase; */
+  background: rgb(243, 245, 247);
+  font-size: 12px;
+}
+.table__pos__app > h1 {
+  font-weight: 400;
+  font-size: 18px;
+}
+.custom-table {
+  /* box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); */
+  margin: 5px;
+  border-collapse: collapse;
+}
+.header-cell {
+  border-radius: 4px;
+}
+.header-cell td {
+  background-color: #43505f;
+  color: white;
+
+  border: 1px solid #055fc5;
+}
+
+.table-row {
+  height: 15px;
+  margin: 5px 0;
+  padding: 10px;
+  border-bottom: 0.3px solid #002d62; /* Add bottom border between rows */
+}
+
+.custom-table td {
+  border-left: 1px solid transparent;
+  border-right: 1px solid transparent;
+  padding: 4px 16px 4px 40px;
+}
+.header-cell tr > td {
+  color: white;
+}
+.custom-table > tbody > tr > td {
+  background: white;
+}
+.custom-table {
+  border-collapse: separate;
+  border-spacing: 0;
+  overflow: hidden; /* Ensure content doesn't overflow rounded corners */
+  border-radius: 5px; /* Apply border-radius to the table */
+}
+
+.custom-table td,
+.custom-table th {
+  padding: 5px 10px;
+  border-top: 1px solid gray;
+}
+
+.custom-table tr:first-child th {
+  border-top: none;
+}
+
+.custom-table tr:last-child td {
+  border-bottom: none;
+}
+.header-cell td {
+  background-color: #43505f;
+  color: white;
+
+  border: 1px solid #055fc5;
+}
+
+.table-row {
+  height: 32px;
+  margin: 5px 0;
+  padding: 10px;
+  border-bottom: 0.3px solid #002d62; /* Add bottom border between rows */
+}
+
+.custom-table td {
+  border-left: 1px solid transparent;
+  border-right: 1px solid transparent;
+}
+.header-cell tr > td {
+  color: white;
+}
+.custom-table > tbody > tr > td {
+  background: white;
+}
+.custom-table {
+  border-collapse: separate;
+  border-spacing: 0;
+  overflow: hidden; /* Ensure content doesn't overflow rounded corners */
+  border-radius: 5px; /* Apply border-radius to the table */
+}
+.narration__all {
+  max-width: 350px;
+  min-width: 350px;
+  max-height: 80px;
+  min-height: 80px;
+}
+/* === HEADING STYLE #3 === */
+.header__of__main h1 {
+  display: inline-block;
+  font-family: "josefin sans";
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 1.5em;
+  padding-bottom: 15px;
+  position: relative;
+  color: var(--bg-color);
+  text-transform: uppercase;
+  margin-left: 15px;
+}
+.header__of__main h1:before {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 5px;
+  width: 55px;
+  background-color: var(--bg-color);
+}
+.header__of__main h1:after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 2px;
+  height: 1px;
+  width: 95%;
+
+  background-color: var(--bg-color);
+}
+textarea {
+  border: 1px solid black;
+  padding: 4px;
+}
+.table {
+  /* width: 60%; */
+  border-collapse: collapse;
+}
+.tbody td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: left;
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.tbody tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.tbody tr:hover {
+  background-color: #eaeaea;
+}
+.table-cell {
+  width: 70px;
+}
+.table-cell2 {
+  text-align: right;
+}
+@media only screen and (max-width: 720px) {
+  .header__of__main h1 {
+    font-size: 20px !important;
+  }
+}

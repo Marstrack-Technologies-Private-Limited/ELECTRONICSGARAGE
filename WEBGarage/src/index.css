@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+input {
+  padding: 3px;
+}
+
+.overflow__y__ {
+  overflow-y: auto !important;
+}
